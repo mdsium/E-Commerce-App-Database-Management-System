@@ -33,13 +33,13 @@ The database contains 14 tables:
 
 This screenshot shows the database and its 14 tables in phpMyAdmin.
 
-![Database tables in phpMyAdmin](database-tables.png)
+![Database tables in phpMyAdmin](assets/database-tables.png)
 
 ### Entity Relationship Diagram (ERD)
 
 The ER diagram illustrates the tables, their fields, and the relationships between the entities.
 
-![E-commerce database ER diagram](er-diagram.png)
+![E-commerce database ER diagram](assets/er-diagram.png)
 
 ## Main Features
 
